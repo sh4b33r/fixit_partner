@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "41874134579",
+    "project_id": "fixit-607b0",
+    "storage_bucket": "fixit-607b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41874134579:android:8417a639282983638e7546",
+        "android_client_info": {
+          "package_name": "com.fixit.fixit_partner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWx7Qgp0O-616k1NXuT9_139K5JPoQGkY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

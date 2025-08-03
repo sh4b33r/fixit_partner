@@ -1,0 +1,47 @@
+
+
+{
+  "phoneNumber": "string",
+  "currentAddress": {
+    "data": {
+      "houseInfo": "/nXulqg (WAo:vHAIM#orB0UYeUa-d-UsSK5CFVg9k1df/",
+      "localityInfo": "/,B7RifC91ngssRBH/",
+      "pinCode": "/870894/",
+      "city": "/ps(1PaAN6qV/d:s.DSl#2osx3)ipyDGCwZO)wD(VtqnJTfB(ckGh0:TH53LGNsR8B)TUsl2,9/",
+      "state": "/BNb6leU:U fInNV2EncV#TFUaihwl6qwXupxBf0Wm-,Uzs6pw#tEaEuDWnvZkpwyusWvSpxFzyb7I2ZMCo#0C-Y/"
+    }
+  },
+  "isCurrentAndPermanentAddressSame": true,
+  "permanentAddress": {
+    "data": {
+      "houseInfo": "/JCFNw/UqLPK o0/",
+      "localityInfo": "/0T0I6-q9oHY,I)VWq.r(DBQsTr0u9efwon4e,eE/oX)Q:k.mb9c9mO-.9(m9zNaK JDEU WZBpWG#TTD/",
+      "pinCode": "/656835/",
+      "city": "/EA #BVREk5)kay,vR:Es/",
+      "state": "/ 2o.Wle3nvGn#RJhBLzHkaaji6YSkbG9nC./"
+    }
+  },
+  "firstName": "string",
+  "lastName": "string",
+  "email": "string",
+  "dob": "string",
+  "workingHours": {
+    "from": "string",
+    "to": "string"
+  },
+  "orderNotifyConfiguration": "CALL",
+  "bankDetails": {
+    "accountNumber": "/27057933683504188981/",
+    "ifsc": "/nMpk09LodmG/",
+    "primary": true,
+    "bankName": "string"
+  },
+  "serviceDetails": {
+    "experience": "string",
+    "service": "CAR_WASH"
+  },
+  "latitude": 0,
+  "longitude": 0
+}
+
+
